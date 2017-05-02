@@ -4,16 +4,13 @@
 > 김민재, 김성령, 박우재, 서의영, 신민정, 이민영
 
 ### 프로젝트 목표
-> [간단한 기능](https://github.com/UiyoungSeo/DokiDokiKakeibo/wiki/%EA%B8%B0%EB%8A%A5)의 영화예매프로그램을 Java와 MySQL로 구현해 보면서 수업 시간에 배운 내용을 다시 한 번 학습하고 객체지향에 입각하여 프로그램을 설계하는 능력을 배양한다.
+> [간단한 기능](https://github.com/UiyoungSeo/Cinema/wiki/%EA%B8%B0%EB%8A%A5)의 영화예매프로그램을 Java와 MySQL로 구현해 보면서 수업 시간에 배운 내용을 다시 한 번 학습하고 객체지향에 입각하여 프로그램을 설계하는 능력을 배양한다.
 
 ### 할 일
 - [ ] 팀명 정하기 
 - [ ] 이름 정하기
 - [x] wiki 작성
-- [ ] 할 일 정하기
 - [ ] 업무 분담하기
-- [ ] 기록 보상 정하기
-- [ ] 추가 게임 정하기
 
 ### 업무분담
 - 개발 - 모두
@@ -21,7 +18,7 @@
 - [DB](https://github.com/UiyoungSeo/Cinema/wiki/DB)
 - Graphic Resource 
 - ppt, 발표준비
-- [Doucmentation](https://github.com/UiyoungSeo/DokiDokiKakeibo/wiki), [Version Control](https://github.com/UiyoungSeo/DokiDokiKakeibo) - 서의영
+- [Doucmentation](https://github.com/UiyoungSeo/Cinema/wiki), [Version Control](https://github.com/UiyoungSeo/Cinema) - 서의영
 
 ### 일정
 **2017.4.17 ~ 2017.5.17**  
