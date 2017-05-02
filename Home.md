@@ -17,8 +17,8 @@
 
 ### 업무분담
 - 개발 - 모두
-- [UI](https://github.com/UiyoungSeo/DokiDokiKakeibo/wiki/UI)
-- [db](https://github.com/UiyoungSeo/DokiDokiKakeibo/wiki/DB)
+- [UI](https://github.com/UiyoungSeo/Cinema/wiki/UI)
+- [DB](https://github.com/UiyoungSeo/Cinema/wiki/DB)
 - Graphic Resource 
 - ppt, 발표준비
 - [Doucmentation](https://github.com/UiyoungSeo/DokiDokiKakeibo/wiki), [Version Control](https://github.com/UiyoungSeo/DokiDokiKakeibo) - 서의영
