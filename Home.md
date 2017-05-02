@@ -37,4 +37,4 @@
 > bla bla 
 
 ### 개발 환경
-Java, Eclipse, MySQL, Photoshop
+Java, Eclipse, MySQL, [HeidiSQL](https://www.heidisql.com), Photoshop
