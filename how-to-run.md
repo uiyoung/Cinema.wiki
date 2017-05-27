@@ -11,7 +11,7 @@ next 쭉 누르다가 finish
 `Project->Properties->Java Build Path->Libraries->Add External JARs`
 
 #### 4. DB
-예전의 cinemaDB 데이터베이스가 존재한다면, drop database cinemaDB; 후 
+예전의 cinemaDB 데이터베이스가 존재한다면, `drop database cinemaDB;` db드롭 후에 
 [SQL파일](https://github.com/UiyoungSeo/Cinema/blob/master/cinemaDB_create.sql) 열어서 Execute All Queries
 
 
