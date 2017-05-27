@@ -6,12 +6,6 @@
 ### 프로젝트 목표
 > [간단한 기능](https://github.com/UiyoungSeo/Cinema/wiki/%EA%B8%B0%EB%8A%A5)의 영화예매프로그램을 Java와 MySQL로 구현해 보면서 수업 시간에 배운 내용을 다시 한 번 학습하고 객체지향에 입각하여 프로그램을 설계하는 능력을 배양한다.
 
-### [할 일](https://github.com/UiyoungSeo/Cinema/blob/master/todo.md)
-- [x] wiki 작성
-- [x] 업무 분담하기
-- [x] DB 설계
-- [x] UI 배치
-
 
 ### 업무분담
 - [DB](https://github.com/UiyoungSeo/Cinema/wiki/DB), 클래스 설계 - 서의영, 이민영
