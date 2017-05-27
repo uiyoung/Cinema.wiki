@@ -1,4 +1,4 @@
-## Welcome to the Cinema(가명) wiki!
+## Cinema
 
 ### Member
 > 김민재, 김성령, 박우재, 서의영, 신민정, 이민영
