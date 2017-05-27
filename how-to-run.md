@@ -1,16 +1,16 @@
-## How to run Cinema
-### 1. git 주소 복사
+### How to run Cinema
+#### 1. git 주소 복사
 `Clone or download->copy to clipboard`
 
-### 2. eclipse에서 import하기
+#### 2. eclipse에서 import하기
 `eclipse->file->import->Git->Projects from Git->Clone URI`   
 URI에 아까 복사한 주소를 입력한다.   
 next 쭉 누르다가 finish
 
-### 3. MySQL 커넥터 연결하기
+#### 3. MySQL 커넥터 연결하기
 `Project->Properties->Java Build Path->Libraries->Add External JARs`
 
-### 4. DB
+#### 4. DB
 예전의 cinemaDB 데이터베이스가 존재한다면, drop database cinemaDB; 후 
 [SQL파일](https://github.com/UiyoungSeo/Cinema/blob/master/cinemaDB_create.sql) 열어서 Execute All Queries
 
@@ -26,12 +26,21 @@ next 쭉 누르다가 finish
 극장관리에서 추가버튼을 누르고 극장번호와 이름을 입력하세요. 극장번호에는 숫자만 넣을 수 있습니다. 나머지는 안써도 등록가능합니다.
 
 #### ②영화정보 입력
-영화관리에서 등록버튼을 누르고 사용자에게 보여질 영화에 대한 정보를 입력해주세요. 지금은 CinemaClient의 images폴더안에 있는 이미지파일 *(영화제목이 美女と野獣, 名探偵コナン　から紅の恋歌（ラブレター）, ゴースト・イン・ザ・シェル, グレートウォール, LION／ライオン ～25年目のただいま～이중 하나일때만)* 사용자프로그램에서 포스터가 보입니다.
+영화관리에서 등록버튼을 누르고 사용자에게 보여질 영화에 대한 정보를 입력해주세요.    
+지금은 영화제목이 아래와 같을 때만 *(CinemaClient의 images폴더안에 있는 이미지파일)* 예매 프로그램에서 포스터가 보입니다. 
+ 
+- 美女と野獣
+- 名探偵コナン　から紅の恋歌（ラブレター）
+- ゴースト・イン・ザ・シェル
+- グレートウォール
+- LION／ライオン ～25年目のただいま
+
+
 
 #### ③ 상영스케줄 입력
 스케줄관리에서 등록버튼을 누르고 상영일, 시간, 영화제목, 극장을 선택해주세요. 이 조건에 맞는 스케줄만 사용자 프로그램에서 예매 할 수 있습니다.
 
-
+---
 
 ### 2. 예매하기(사용자)
 
