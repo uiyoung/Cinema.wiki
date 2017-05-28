@@ -1,6 +1,6 @@
 
 ### [할 일](https://github.com/UiyoungSeo/Cinema/blob/master/todo.md)
-- [ ] 팀명 정하기, 프로젝트 이름 정하기
+- [x] 팀명 정하기, 프로젝트 이름 정하기
 - [x] wiki 작성
 - [x] 업무 분담하기
 - [x] DB 설계
