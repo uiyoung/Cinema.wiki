@@ -42,7 +42,7 @@ next 쭉 누르다가 finish
 
 ---
 
-### [2. 예매하기(사용자)](https://github.com/UiyoungSeo/Cinema/tree/master/Cinema)
+### [2. 예매하기(사용자)](https://github.com/UiyoungSeo/Cinema/tree/master/CinemaClient)
 
 관리자가 입력한 영화정보를 db에서 불러와 확인하고 영화, 극장, 날짜, 시간, 좌석을 선택하여 티켓을 예매할 수 있습니다.    
  `CinemaClient에서 views.login 패키지의 Login.java를 실행합니다.`   
