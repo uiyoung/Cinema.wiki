@@ -11,12 +11,12 @@
 ### 업무분담
 - [DB](https://github.com/UiyoungSeo/Cinema/wiki/DB), 클래스 설계 - 서의영, 이민영
 - [UI, UX](https://github.com/UiyoungSeo/Cinema/wiki/UI) - 김민재, 김성령
-- [CinemaManager](https://github.com/UiyoungSeo/CinemaManager) - 신민정, 이민영
-- [MainMenu](https://github.com/UiyoungSeo/Cinema/blob/master/src/views/MainMenu.java) - 김민재
-- [상영영화정보](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/movieinfo) - 김성령
-- [Reservation](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/reservation), [MyTicket](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/myticket) - 서의영
-- [Payment](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/payment) - 김성령
-- [Login, Sign in, Find](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/login), [MyAccount](https://github.com/UiyoungSeo/Cinema/tree/master/src/views/myaccount) - 박우재
+- [CinemaManager](https://github.com/UiyoungSeo/Cinema/tree/master/CinemaManager) - 신민정, 이민영
+- [MainMenu](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/MainMenu.java) - 김민재
+- [상영영화정보](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/movieinfo) - 김성령
+- [Reservation](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/reservation), [MyTicket](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/myticket) - 서의영
+- [Payment](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/payment) - 김성령
+- [Login, Sign in, Find](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/login), [MyAccount](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/myaccount) - 박우재
 - [Doucmentation](https://github.com/UiyoungSeo/Cinema/wiki), [Version Control](https://github.com/UiyoungSeo/Cinema) - 서의영
 - ppt, 발표준비
 
