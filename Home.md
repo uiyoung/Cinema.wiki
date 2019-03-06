@@ -18,7 +18,7 @@
 - [Payment](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/payment) - 김성령
 - [Login, Sign in, Find](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/login), [MyAccount](https://github.com/UiyoungSeo/Cinema/blob/master/CinemaClient/src/views/myaccount) - 박우재
 - [Doucmentation](https://github.com/UiyoungSeo/Cinema/wiki), [Version Control](https://github.com/UiyoungSeo/Cinema) - 서의영
-- ppt, 발표준비
+- [ppt](https://github.com/uiyoung/Cinema/blob/master/cinemaV.pptx), 발표준비
 
 ### 일정
 **2017.5.1 ~ 2017.5.31**  
